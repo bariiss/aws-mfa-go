@@ -1,3 +1,5 @@
+
+
 # AWS MFA Go
 
 A robust Go application for managing AWS Multi-Factor Authentication (MFA) session tokens. This tool simplifies the process of obtaining and managing temporary credentials for AWS CLI and SDK operations when MFA is enabled.
@@ -62,7 +64,7 @@ Add these to your shell configuration file (`.bashrc`, `.zshrc`, etc.) for persi
 1. Ensure your base AWS credentials are configured in `~/.aws/credentials`:
 
 ```ini
-[your-aws-profile]
+[your-aws-profile-go]
 aws_access_key_id = YOUR_ACCESS_KEY
 aws_secret_access_key = YOUR_SECRET_KEY
 aws_mfa_device = arn:aws:iam::ACCOUNT_ID:mfa/YOUR_USERNAME
